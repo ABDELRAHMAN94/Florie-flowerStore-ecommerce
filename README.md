@@ -35,11 +35,11 @@ Explore Florie's digital presence across its official social media platforms:
 | Name | Role & Responsibilities |
 |---|---|
 | Abdelrahman Elfeky | Team Leader, Market Analyst & Content Visual Identity Creator |
-| Kirollos Salib | Media Buyer & Content Creator |
+| Kirollos Salib | Media Buyer & CopyWriter |
 | Doaa Samir | Brand Name & Logo Creator, Video Script Writer |
-| Ahmed Gamal | Video Editor & Market Analyst |
+| Ahmed Gamal | Video Creator & Market Analyst |
 | Soha Sabry | Content Calendar Organizer |
-| Shaimaa Shokry | Social Media Coordinator |
+| Shaimaa Shokry | Social Media Coordinator & Video Editor |
 
 ---
 
