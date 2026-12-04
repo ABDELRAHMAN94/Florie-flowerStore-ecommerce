@@ -1,6 +1,6 @@
 # Florie – Omnichannel Flower & Gifting Business
 
-## Project Overview
+## 1. Project Overview
 
 Florie is a local flower and gifting business concept in Alexandria, Egypt, combining the personal experience of a physical flower shop with the convenience of an online store.
 
@@ -16,11 +16,21 @@ The goal is to build a recognizable local brand that connects flowers with emoti
 
 ---
 
-## Instructor
+## 2. Official Social Media Channels
 
-# Moamen Elbadry
+Explore Florie's digital presence across its official social media platforms:
 
-## Team Members
+- **Facebook:** [Florie – Flowers & Gifts](https://www.facebook.com/FlorieFlowersAndGifts/)
+- **Instagram:** [@florieflowersandgifts](https://www.instagram.com/florieflowersandgifts/)
+- **YouTube:** [Florie – Flowers & Gifts](https://www.youtube.com/@FlorieFlowersAndGifts)
+
+---
+
+## 3. Instructor
+
+**Moamen Elbadry**
+
+## 4. Team Members
 
 | Name | Role & Responsibilities |
 |---|---|
@@ -33,7 +43,7 @@ The goal is to build a recognizable local brand that connects flowers with emoti
 
 ---
 
-# Work Plan & Marketing Strategy
+# 5. Work Plan & Marketing Strategy
 
 ## Project Workflow
 
@@ -91,9 +101,10 @@ Based on the results, we identify areas for improvement and optimize content and
 
 ---
 
-# SMART Marketing Objectives & KPIs
+# 6. SMART Marketing Objectives & KPIs
 
 ## Measurement Period
+
 **First 3 Months (90 Days)**
 
 The following objectives define the primary marketing targets for Florie's initial digital marketing activities across Facebook and Instagram.
@@ -138,7 +149,7 @@ The following objectives define the primary marketing targets for Florie's initi
 
 ---
 
-## Expected Outcomes
+## 7. Expected Outcomes
 
 By following these six phases and monitoring the defined marketing KPIs, we aim to:
 
@@ -151,9 +162,12 @@ By following these six phases and monitoring the defined marketing KPIs, we aim 
 
 ---
 
-## Project Resources & Documentation
+## 8. Project Resources & Documentation
 
 All project deliverables, research, marketing materials, creative designs, and supporting documents are available in the following Google Drive folder.
 
 **[Access the Complete Project Drive](https://drive.google.com/drive/folders/1lV8xOSvWBl__nKwr2Hsyd8CRDAjA2Dwo?usp=sharing)**
 
+---
+
+*Florie – More Than Just Flowers.*
